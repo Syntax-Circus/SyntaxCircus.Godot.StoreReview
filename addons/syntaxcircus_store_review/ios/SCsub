@@ -1,0 +1,7 @@
+Import("env")
+
+# Use the exact pinned engine's flags and generated headers; build only this static plugin.
+plugin = env.Clone()
+plugin.Append(CCFLAGS=["-fobjc-arc"])
+library = plugin.StaticLibrary("#bin/SyntaxCircusStoreReview", ["store_review.mm"])
+Alias("syntaxcircus_store_review_plugin", library)

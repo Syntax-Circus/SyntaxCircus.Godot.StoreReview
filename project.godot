@@ -1,0 +1,6 @@
+; Test host for the addon: lets the headless GDScript tests resolve res://addons/syntaxcircus_store_review/.
+config_version=5
+
+[application]
+config/name="SyntaxCircus.Godot.StoreReview tests"
+config/features=PackedStringArray("4.8")
