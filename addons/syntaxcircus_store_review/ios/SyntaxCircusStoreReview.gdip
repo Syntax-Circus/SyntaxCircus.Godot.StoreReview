@@ -1,0 +1,13 @@
+[config]
+name="SyntaxCircusStoreReview"
+binary="SyntaxCircusStoreReview.xcframework"
+initialization="syntaxcircus_store_review_init"
+deinitialization="syntaxcircus_store_review_deinit"
+
+[dependencies]
+linked=[]
+embedded=[]
+system=["Foundation.framework", "StoreKit.framework", "UIKit.framework"]
+capabilities=[]
+files=[]
+linker_flags=[]
